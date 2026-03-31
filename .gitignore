@@ -1,0 +1,15 @@
+# 忽略模型权重文件
+*.safetensors
+*.bin
+*.pth
+*.pt
+*.ckpt
+
+# 忽略微调生成的检查点和日志目录
+checkpoints/
+runs/
+outputs/
+
+# 忽略 Python 缓存和虚拟环境
+__pycache__/
+.env

@@ -5,8 +5,12 @@ from peft import PeftModel
 import os
 
 # 路径配置 (与训练脚本保持一致)
+<<<<<<< HEAD
+model_id = r"D:\Repositories\LLaMA8B\models\LLM-Research\Meta-Llama-3-8B-Instruct"
+=======
 base_model_id = "meta-llama/Meta-Llama-3-8B-Instruct"
 adapter_path = "./outputs/llama3-8b-lora"
+>>>>>>> 40c4a22c30c08c6397ee94b252b75e82de3dd586
 
 print("正在初始化 Web UI，加载模型中...")
 

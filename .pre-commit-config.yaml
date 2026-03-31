@@ -1,0 +1,6 @@
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v4.5.0  # 使用稳定版本
+    hooks:
+      - id: check-added-large-files
+        args: ['--maxkb=51200']  # 限制最大文件为 50MB (50 * 1024 KB)
