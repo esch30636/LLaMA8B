@@ -7,12 +7,12 @@ from peft import LoraConfig, get_peft_model, prepare_model_for_kbit_training
 from datasets import load_dataset
 
 # 1. 基础配置
-model_id = "meta-llama/Meta-Llama-3-8B-Instruct" 
+# 动态获取绝对路径，彻底避免 Windows 路径反斜杠报错
+current_dir = os.path.dirname(os.path.abspath(__file__))
+model_id = os.path.join(current_dir, "models", "LLM-Research", "Meta-Llama-3-8B-Instruct") 
 output_adapter_path = "./outputs/llama3-8b-lora-final"
 log_dir = "./outputs/results"
 
-# 动态获取绝对路径，彻底避免 Windows 路径反斜杠报错
-current_dir = os.path.dirname(os.path.abspath(__file__))
 data_path = os.path.join(current_dir, "data", "train.jsonl")
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(message)s')
